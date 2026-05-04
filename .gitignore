@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Reports
+multi_agent_report_*.md
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
